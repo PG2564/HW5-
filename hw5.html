@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>All Pagination Examples</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        h2 {
+            margin-top: 40px;
+            margin-bottom: 15px;
+            font-size: 22px;
+            color: #333;
+        }
+
+        .pagination {
+            display: flex;
+            list-style: none;
+            padding: 0;
+            margin: 15px 0;
+        }
+
+        .pagination li {
+            margin: 0 5px;
+        }
+
+        .pagination a {
+            text-decoration: none;
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            color: #007bff;
+            transition: 0.3s;
+        }
+
+        .pagination a:hover {
+            background: #007bff;
+            color: white;
+        }
+
+        .pagination .active a {
+            background: #007bff;
+            color: white;
+            border-color: #007bff;
+        }
+
+       
+        .rounded a {
+            border-radius: 50%;
+            color: #333;
+            border: 1px solid #ccc;
+        }
+
+        .rounded a:hover {
+            background: #333;
+            color: #fff;
+        }
+
+        .rounded .active a {
+            background: #333;
+            color: #fff;
+        }
+
+        
+        .buttons a {
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 4px;
+        }
+
+        .buttons a:hover {
+            background: #0056b3;
+        }
+
+        .buttons .active a {
+            background: #0056b3;
+        }
+
+        
+        .minimal a {
+            border: none;
+            border-bottom: 2px solid transparent;
+            color: #333;
+            font-size: 18px;
+            padding: 5px 8px;
+        }
+
+        .minimal a:hover {
+            border-bottom: 2px solid #333;
+        }
+
+        .minimal .active a {
+            border-bottom: 2px solid #333;
+            font-weight: bold;
+        }
+
+        
+        .center {
+            justify-content: center;
+        }
+
+        .right {
+            justify-content: flex-end;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Pagination Examples (HTML + CSS)</h1>
+
+    
+    <h2>1. Simple Pagination</h2>
+    <ul class="pagination">
+        <li><a href="#">«</a></li>
+        <li><a href="#">1</a></li>
+        <li class="active"><a href="#">2</a></li>
+        <li><a href="#">3</a></li>
+        <li><a href="#">»</a></li>
+    </ul>
+
+    
+    <h2>2. Rounded Pagination</h2>
+    <ul class="pagination rounded center">
+        <li><a href="#">«</a></li>
+        <li><a href="#">1</a></li>
+        <li class="active"><a href="#">2</a></li>
+        <li><a href="#">3</a></li>
+        <li><a href="#">»</a></li>
+    </ul>
+
+    
+    <h2>3. Button Style Pagination</h2>
+    <ul class="pagination buttons right">
+        <li><a href="#">Prev</a></li>
+        <li><a href="#">1</a></li>
+        <li class="active"><a href="#">2</a></li>
+        <li><a href="#">3</a></li>
+        <li><a href="#">Next</a></li>
+    </ul>
+
+    
+    <h2>4. Minimal Pagination</h2>
+    <ul class="pagination minimal center">
+        <li><a href="#">Prev</a></li>
+        <li><a href="#">1</a></li>
+        <li class="active"><a href="#">2</a></li>
+        <li><a href="#">3</a></li>
+        <li><a href="#">Next</a></li>
+    </ul>
+
+</body>
+
+</html>
